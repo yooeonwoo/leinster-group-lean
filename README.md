@@ -16,3 +16,7 @@ The statements and definition come from `FormalConjectures/Wikipedia/LeinsterGro
 `Challenge.lean` contains the upstream definition and the four theorem statements with deliberate `sorry` placeholders. `comparator.json` selects the four theorem names with `"definition_names": []`. `Solution.lean` imports the independently written proofs through `LeinsterGroup.lean`.
 
 Run `lake build` and `lake env leanchecker Solution`. On Linux, `bash scripts/verify-comparator.sh` runs Comparator with the bundled NanoDa and con-ron kernels in addition to Lean’s kernel. The local verification transcript is in `.lake/verification.txt`.
+
+## Development & Verification
+- **Production:** Under human maintainer direction (`Eonwoo Yoo`), the AI coding agent (`OpenAI Codex in Orca`) drafted the original Lean 4 proof modules and packaging from the cited mathematical sources and pinned upstream statements.
+- **Self-assessment:** The maintainer (`Eonwoo Yoo`) audited statement and definition fidelity, Mathlib-only source originality, `0 sorry` outside `Challenge.lean`, standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and independent verification via `lake build`, `leanchecker`, and Palomar Comparator (Lean, NanoDa, and con-ron). No independent human domain-expert mathematical referee has reviewed the proof.
