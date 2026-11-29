@@ -1,0 +1,51 @@
+version: v0.4
+project:
+  name: Leinster groups
+  description: Four theorems on finite groups whose normal subgroup orders sum to twice the group order.
+  authors: ["Eonwoo Yoo (yooeonwoo)"]
+  responsible_maintainers: ["Eonwoo Yoo (yooeonwoo)"]
+  license: Apache-2.0
+sources:
+  - title: Perfect numbers and groups
+    authors: [Tom Leinster]
+    id: "arXiv:math/0104012"
+    type: article
+    relationship: independently-proves
+  - title: Leinster Groups
+    authors: [The Formal Conjectures Authors]
+    id: "FormalConjectures/Wikipedia/LeinsterGroup.lean@f606af160664c5a10952e9a957b100a1cd45bbeb"
+    type: theorem statements
+    relationship: formalizes
+    license: Apache-2.0
+classification:
+  arxiv: [math.GR, math.NT]
+  msc2020: ["20D25", "11A25"]
+automation:
+  methods:
+    - method: autonomous
+      framework: OpenAI Codex in Orca
+      prompting_notes: A human supplied the statements, mathematical blueprint, and verification requirements.
+review:
+  status: self-assessed
+status:
+  scope: Four selected theorems about cyclic, abelian, nonabelian, and dihedral Leinster groups.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: LeinsterGroup.cyclic_of_perfect_is_leinster
+      file: LeinsterGroup.lean
+      sorry_count: 0
+      comparator_config: comparator.json
+    - declaration: LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect
+      file: LeinsterGroup.lean
+      sorry_count: 0
+      comparator_config: comparator.json
+    - declaration: LeinsterGroup.exists_nonabelian_leinster_group
+      file: LeinsterGroup.lean
+      sorry_count: 0
+      comparator_config: comparator.json
+    - declaration: LeinsterGroup.dihedral_is_leinster_iff_odd_perfect
+      file: LeinsterGroup.lean
+      sorry_count: 0
+      comparator_config: comparator.json

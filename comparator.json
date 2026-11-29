@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LeinsterGroup.cyclic_of_perfect_is_leinster",
+    "LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect",
+    "LeinsterGroup.exists_nonabelian_leinster_group",
+    "LeinsterGroup.dihedral_is_leinster_iff_odd_perfect"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
